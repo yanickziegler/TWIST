@@ -4,7 +4,7 @@
 
 This repository provides an R implementation of the **Tree Water Imbalance and Storage Tracker (TWIST)** module presented in the manuscript:
 
-**Ziegler et al. (2026, in review.). _TWIST: A diagnostic framework for representing tree water deficit dynamics in process-based forest models_.**
+**Ziegler et al. (accepted 2026 in Tree Physiology). _TWIST: A diagnostic framework for representing tree water deficit dynamics in process-based forest models_. https://doi.org/10.1093/treephys/tpag189.**
 
 The repository contains the core TWIST functions, a reproducible example workflow, and two additional scripts for parameter calibration and parameter uncertainty analysis. Together, these files allow reproduction of the **TWD** and **RWC** time series shown in the accompanying publication, as well as derivation of the corresponding **best-fit parameter set** and the set of **acceptable parameter solutions**. At the same time, the code is intended as a compact template for applying TWIST to new datasets or coupling it to ecosystem models that provide the required inputs. 
 
@@ -249,11 +249,11 @@ The code is distributed under an MIT License to encourage reuse and adaptation.
 
 If using or modifying this code in your own work, please cite the accompanying paper:
 
-**TO DO: include full manuscript reference once published**
+**Ziegler, Yanick, Pia Labenski, Martin Thurner, Jan Krejza, Ladislav Sigut, Nadine K. Ruehr, Rüdiger Grote (2026, in press). “TWIST: A Diagnostic Framework for Representing Tree Water Deficit Dynamics in Process-Based Forest Models”. Tree Physiology. https://doi.org/10.1093/treephys/tpag189.**
 
 For the code itself:
 
-**Ziegler, Y., Ruehr, N. and Grote, R. (2026). _Tree Water Imbalance and Storage Tracker (TWIST) module_. Zenodo. https://doi.org/10.5281/zenodo.17979712**
+**Ziegler, Y., Ruehr, N. and Grote, R. (2026). _Tree Water Imbalance and Storage Tracker (TWIST) module_. Zenodo. https://doi.org/10.5281/zenodo.17979712.**
 
 ---
 
@@ -262,6 +262,6 @@ For the code itself:
 For questions, extensions, or reporting issues:
 
 **Yanick Ziegler**  
-yanick.ziegler@kit.edu
+yanick.ziegler@kit.edu or yanick.ziegler@tum.de
 
 Karlsruhe Institute of Technology, Institute of Meteorology and Climate Research – Atmospheric Environmental Research (KIT/IMK-IFU)
